@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "series": {
+  "id": "mathematics-guyana",
+  "subject": "CSEC Mathematics",
+  "student": "Jamal Fredericks",
+  "goal": "75% or better on Mock 2, and a Grade I in CSEC Mathematics in May-June 2027",
+  "cover": "https://csecgym.github.io/jamal.csec.2027.mathematics/assets/cover.jpg",
+  "series_playlist": "https://www.youtube.com/playlist?list=PLSumSjFCUruk",
+  "course_playlist": "https://www.youtube.com/playlist?list=PLUVKbsZosp2Q"
+ },
+ "shorts": [],
+ "episodes": [
+  {
+   "n": 1,
+   "week": 1,
+   "session": 1,
+   "date": "Mon 7 Dec 2026",
+   "title": "The Redo, Marked",
+   "summary": "Meet Jamal Fredericks from Linden, Guyana. He sat the Grade 11 Mock Exam 1 on 1 December 2026 and got about 63%. He redid Mathematics Paper 02 under exam time, and Miss Morrison marks his handwritten script with him.",
+   "video_id": "MDzlmasED1E",
+   "question_sheet": "https://csecgym.github.io/jamal.csec.2027.mathematics/sheets/ep-01-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/jamal.csec.2027.mathematics/sheets/ep-01-answers.pdf",
+   "corrections": "https://csecgym.github.io/jamal.csec.2027.mathematics/sheets/ep-01-corrections.pdf",
+   "lessons": [
+    {
+     "n": 39,
+     "title": "Matrices",
+     "video_id": "9R8lv8D24eE",
+     "why": "For matrices: Multiply row into column: each entry is a row of the first times a column of the second."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 39 (Matrices) before Wednesday.",
+    "Read every question twice and underline what it asks for.",
+    "Do the matrix product AB again, row into column, and check the top-right entry."
+   ]
+  },
+  {
+   "n": 2,
+   "week": 1,
+   "session": 2,
+   "date": "Wed 9 Dec 2026",
+   "title": "The Diagnosis and the Plan",
+   "summary": "Jamal's skill profile from the redo, five weaknesses each with evidence and clear steps, two habits, his strengths, and an 11-week plan to Mock 2, then on to CSEC in May-June 2027.",
+   "video_id": "5DWoHEvGIzo",
+   "question_sheet": null,
+   "answers": null,
+   "corrections": null,
+   "lessons": [
+    {
+     "n": 39,
+     "title": "Matrices",
+     "video_id": "9R8lv8D24eE",
+     "why": "For matrices: Multiply row into column: each entry is a row of the first times a column of the second."
+    }
+   ],
+   "homework": []
+  },
+  {
+   "n": 3,
+   "week": 1,
+   "session": 3,
+   "date": "Fri 11 Dec 2026",
+   "title": "Matrices, Row Into Column",
+   "summary": "Matrices, row into column: why a row meets a column (a shop bill), the size check, AB from Mock 1 Question 6 built entry by entry, 2A + C = AB solved with its two free checks, and AB is not BA.",
+   "video_id": "gOTORBV39SE",
+   "question_sheet": null,
+   "answers": null,
+   "corrections": null,
+   "lessons": [
+    {
+     "n": 50,
+     "title": "Determinants, Inverses and Matrix Transformations",
+     "video_id": "csuFlkZ1Huk",
+     "why": "For matrices: Multiply row into column: each entry is a row of the first times a column of the second."
+    }
+   ],
+   "homework": []
+  }
+ ]
+}
