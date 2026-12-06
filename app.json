@@ -9,7 +9,12 @@
   "series_playlist": "https://www.youtube.com/playlist?list=PLSumSjFCUruk",
   "course_playlist": "https://www.youtube.com/playlist?list=PLUVKbsZosp2Q"
  },
- "shorts": [],
+ "shorts": [
+  {
+   "title": "Meet Jamal",
+   "video_id": "tKYeMfh1-Jo"
+  }
+ ],
  "episodes": [
   {
    "n": 1,

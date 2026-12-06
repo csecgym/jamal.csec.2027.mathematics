@@ -4,7 +4,7 @@ Jamal Fredericks, 16, lives in Wismar, Linden, with his mother, a nurse at the L
 
 She is tutored by Miss Morrison, three times a week from 7 December 2026, to Mock 2 and on to CSEC in May-June 2027.
 
-- Study site, with progress: https://csecgym.github.io/jamal.csec.2027.mathematics/
+- Study site, with progress: https://csecgym.com/study/jamal/ (this repository holds its PDFs, pictures and app.json; the old github.io pages redirect there)
 - The series on YouTube: https://www.youtube.com/playlist?list=PLSumSjFCUruk
 - The complete course on YouTube: https://www.youtube.com/playlist?list=PLUVKbsZosp2Q
 - The plan: [plan.md](plan.md)
